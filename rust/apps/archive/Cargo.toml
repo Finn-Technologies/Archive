@@ -1,0 +1,14 @@
+[package]
+name = "finn-archive"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "FinnOS Archive — pure-Rust frosted glass archive inspector, creator, and safe extractor"
+
+[dependencies]
+gtk = "0.18"
+finn-ui = { git = "https://github.com/Finn-Technologies/FinnOS-SDK", rev = "2a9e4ff87b98748e522dbe8480180e9daff70399" }
+finn-session-client = { git = "https://github.com/Finn-Technologies/FinnOS-SDK", rev = "2a9e4ff87b98748e522dbe8480180e9daff70399" }
+flate2 = "1.1"
+tar = { version = "0.4", default-features = false }
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
